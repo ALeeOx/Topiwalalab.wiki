@@ -42,3 +42,12 @@ If you want to do this on RStudio on UKBRAP, [start a session](https://dnanexus.
 `dx download data_dictionary_2025feb.csv`
 
 Change the file name if you have a new data dictionary. Once you have the dictionary on R, you can extract the field IDs of interest to save into a .txt file.
+
+**Working in R Studio**
+In terminal, save files by using dx upload into the project storage (if your session is based in the main project space) then remember to move into your own folder so we don't clog up the project storage.
+
+`dx upload test.txt` #Saves the file test.txt into the main project storage
+`dx mv test.txt some_folder/` #Moves the file test.txt into 'some_folder'. 
+
+If 'some_folder' does not exist it renames the file to 'some_folder.txt', so remember to check this. 
+Remember to check your files have saved by navigating into the folders you would expect them to be in before terminating your R Studio session!! Files you work on in RStudio are saved on a temporary drive that gets erased the moment the session is terminated so you will lose it unless you save. You can also save your .Rmd file directly into the project.
