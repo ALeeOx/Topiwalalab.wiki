@@ -1,3 +1,6 @@
 Welcome to the Topiwalalab wiki!
 
 Here are some resources to help you get started with UKBRAP (see pages on the right)
+
+- [Extracting data from the UKBRAP](https://github.com/ALeeOx/Topiwalalab/wiki/Extracting-data-on-UKBRAP)
+- [Working with RStudio](https://github.com/ALeeOx/Topiwalalab/wiki/Working-in-R-Studio)
