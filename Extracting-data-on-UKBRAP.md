@@ -1,12 +1,14 @@
-**Extracting data on UKBRAP** last updated 2.5.25
+# **Extracting data on UKBRAP** 
 
-If you are working in our group you are likely to require a large amount of phenotypic and imaging/bulk data from the UKB. This is a guide written for beginners who have never coded before so it may be a bit simplistic if you are more advanced, but please feel free to add to it/change it if you have a more elegant way to do this!
+Updated 2.5.25
 
-**Step 1: Getting a list of field IDs you are interested in - needs to be in a .txt file**
+If you are working in our group you are likely to require a large amount of phenotypic and imaging/bulk data from the UKB. This is a guide written for beginners who have never coded before so it may be a bit simplistic if you are a more advanced coder, but please feel free to add to it/change it if you have a more elegant way to do this!
+
+## **Step 1: Getting a list of field IDs you are interested in - needs to be in a .txt file**
 
 First, have a look at the dataset and work out which fields you are interested in. To do this, navigate to the UKBRAP group main page. You should create a folder for your own work here with your name so we know whose it is and know not to alter any files in it. 
 
-**Method 1: CohortBrowser**
+### **Method 1: CohortBrowser**
 
 On the main project page (before you go into your folder), you will find at least one CohortBrowser type file:
 
@@ -30,11 +32,11 @@ The value of 'Link' is how the data is coded on the RAP. In this case p670_i0 me
 
 Next, you upload your .txt file into the UKBRAP by navigating to your folder, clicking 'Add' on the top right, and select 'Upload data'.
 
-**Method 2: Using the main data dictionary**
+### **Method 2: Using the main data dictionary**
 
 The data dictionary containing a list of all the variables within Anya's master dataset is in the main page of the project. The data dictionary is a csv file of what each code means, the UKB path to it, and which data field/instance it relates to and unit of measurement. The current file is named 'data_dictionary_2025feb.csv'.
 
-If there has been a new data download and you are trying to do this for a new dataset, follow the instructions on here: https://community.ukbiobank.ac.uk/hc/en-gb/articles/15955597101085-Is-there-a-data-dictionary
+If there has been a new data download and you are trying to do this for a new dataset, follow the instructions [here](https://community.ukbiobank.ac.uk/hc/en-gb/articles/15955597101085-Is-there-a-data-dictionary).
 
 The dictionary can be used within RStudio/Jupyter Lab or downloaded onto your computer. You can then look through the variables of interest and generate your field ID .txt file from this.
 
@@ -43,11 +45,30 @@ If you want to do this on RStudio on UKBRAP, [start a session](https://dnanexus.
 
 Change the file name if you have a new data dictionary. Once you have the dictionary on R, you can extract the field IDs of interest to save into a .txt file.
 
-**Working in R Studio**
-In terminal, save files by using dx upload into the project storage (if your session is based in the main project space) then remember to move into your own folder so we don't clog up the project storage.
+***
 
-`dx upload test.txt` #Saves the file test.txt into the main project storage
-`dx mv test.txt some_folder/` #Moves the file test.txt into 'some_folder'. 
+## **Step 2: Using table Exporter**
 
-If 'some_folder' does not exist it renames the file to 'some_folder.txt', so remember to check this. 
-Remember to check your files have saved by navigating into the folders you would expect them to be in before terminating your R Studio session!! Files you work on in RStudio are saved on a temporary drive that gets erased the moment the session is terminated so you will lose it unless you save. You can also save your .Rmd file directly into the project.
+The best way of extracting a high amount of phenotype data for a cohort is using Table Exporter. There are other ways, detailed [here](https://dnanexus.gitbook.io/uk-biobank-rap/working-on-the-research-analysis-platform/accessing-data/accessing-phenotypic-data), but the main way I've found that works for me with the least amount of headache/python coding is Table Exporter.
+
+Go to Tools dropdown menu on the top of your UKBRAP page and select 'Tools Library'.
+![Screenshot 2025-05-02 at 15 38 22](https://github.com/user-attachments/assets/21e56f0a-8cbb-401d-9bf8-06150baae3bf)
+
+
+Scroll down the list (it's alphabetical) and find 'Table Exporter' and click on the words 'Table Exporter'. It takes you to the Table exporter information page which actually contains all the inputs and details on what you can modify here. Click the green 'Run' button on the top left. 
+![Screenshot 2025-05-02 at 15 39 55](https://github.com/user-attachments/assets/dd2c47cd-39cc-4c2b-9af3-a659d2b081d7)
+
+This then takes you to a few menus where you can input information. Please change the Job Name to whatever you want your job name to be, and please select your output location (ideally your folder within the main project, to reduce clutter).
+
+![Screenshot 2025-05-02 at 15 45 29](https://github.com/user-attachments/assets/a612ce0e-5d91-4636-9959-606df4a203ea)
+
+The next screen allows you to populate your dataset. Under 'Dataset or cohort or Dashboard', select the main dataset or cohort you are interested in. The class can be CohortBrowser or Database or Dataset. The file containing Field Names is the .txt file you generated earlier. 
+
+**IMPORTANT:** 
+Remember to rename your dataset here, under 'Options'>Output Prefix, otherwise it will save a file called data.csv into your output folder. The RAP overwrites if there are 2 files with the same name so you could potentially overwrite yours or someone else's file if you are not careful!! Just put in the name of your file here, e.g. smokingcohort. Table Exporter adds the .csv automatically at the end. The coding option 'RAW' presents the data in a format coded by the biobank, e.g. Sex = 0 for "Female". Header style "UKB-Format" gives you headers that match the original UKB format, e.g. 123-4.5
+
+![Screenshot 2025-05-02 at 15 51 06](https://github.com/user-attachments/assets/15ce36b2-6864-4144-b9df-ea66c0fcfa52)
+
+Once you are done with this, click 'Start analysis' and everything should proceed. Monitor your progress in the Monitor tab (it will automatically redirect you to this). It takes some time to export. Once it is ready, you will be notified via email. To access the file you can click the link in the file or go to your project and navigate to where you are expecting it to be.
+
+Voila, you have extracted data!
