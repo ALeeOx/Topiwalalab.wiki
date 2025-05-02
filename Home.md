@@ -4,3 +4,6 @@ Here are some resources to help you get started with UKBRAP (see pages on the ri
 
 - [Extracting data from the UKBRAP](https://github.com/ALeeOx/Topiwalalab/wiki/Extracting-data-on-UKBRAP)
 - [Working with RStudio](https://github.com/ALeeOx/Topiwalalab/wiki/Working-in-R-Studio)
+
+
+Any bugs/comments please get in touch with Dr Angie Lee (angeline.lee@ndph.ox.ac.uk)
