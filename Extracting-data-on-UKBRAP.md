@@ -2,7 +2,7 @@
 
 If you are working in our group you are likely to require a large amount of phenotypic and imaging/bulk data from the UKB. This is a guide written for beginners who have never coded before so it may be a bit simplistic if you are more advanced, but please feel free to add to it/change it if you have a more elegant way to do this!
 
-**Step 1: Getting a list of field IDs you are interested in**
+**Step 1: Getting a list of field IDs you are interested in - needs to be in a .txt file**
 
 First, have a look at the dataset and work out which fields you are interested in. To do this, navigate to the UKBRAP group main page. You should create a folder for your own work here with your name so we know whose it is and know not to alter any files in it. 
 
@@ -37,3 +37,8 @@ The data dictionary containing a list of all the variables within Anya's master 
 If there has been a new data download and you are trying to do this for a new dataset, follow the instructions on here: https://community.ukbiobank.ac.uk/hc/en-gb/articles/15955597101085-Is-there-a-data-dictionary
 
 The dictionary can be used within RStudio/Jupyter Lab or downloaded onto your computer. You can then look through the variables of interest and generate your field ID .txt file from this.
+
+If you want to do this on RStudio on UKBRAP, [start a session](https://dnanexus.gitbook.io/uk-biobank-rap/working-on-the-research-analysis-platform/running-analysis-jobs/rstudio), then upload the data dictionary in the Terminal tab using dx download, e.g. 
+`dx download data_dictionary_2025feb.csv`
+
+Change the file name if you have a new data dictionary. Once you have the dictionary on R, you can extract the field IDs of interest to save into a .txt file.
