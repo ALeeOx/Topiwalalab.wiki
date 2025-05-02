@@ -1,4 +1,4 @@
-**Extracting data on UKBRAP**
+**Extracting data on UKBRAP** last updated 2.5.25
 
 If you are working in our group you are likely to require a large amount of phenotypic and imaging/bulk data from the UKB. This is a guide written for beginners who have never coded before so it may be a bit simplistic if you are more advanced, but please feel free to add to it/change it if you have a more elegant way to do this!
 
@@ -30,7 +30,7 @@ The value of 'Link' is how the data is coded on the RAP. In this case p670_i0 me
 
 Next, you upload your .txt file into the UKBRAP by navigating to your folder, clicking 'Add' on the top right, and select 'Upload data'.
 
-**Using the main data dictionary**
+**Method 2: Using the main data dictionary**
 
 The data dictionary containing a list of all the variables within Anya's master dataset is in the main page of the project. The data dictionary is a csv file of what each code means, the UKB path to it, and which data field/instance it relates to and unit of measurement. The current file is named 'data_dictionary_2025feb.csv'.
 
