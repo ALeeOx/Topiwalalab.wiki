@@ -9,7 +9,7 @@ This is an abbreviated version.
 
 ## Getting files into your workspace
 1. Go to the Terminal tab (next to Console)
-2. Download DNAnexus project files into the environment using dx download. E.g. `dx download test.csv`. Downloaded files will appear on the bottom right 'Files'. Think of this as putting the appropriate .csv or data files into a box that RStudio can use. RStudio is operating in a separate environment to our main project DNANexus folders, so it cannot see anything you have not added to your virtual environment.
+2. Download DNAnexus project files into the environment using dx download. E.g. `dx download test.csv`. RStudio will automatically look in the main project folder for the file, so if your file is in your folder, add the path, e.g. 'dx download /Angie/test.csv' Downloaded files will appear on the bottom right 'Files'. Think of this as putting the appropriate .csv or data files into a box that RStudio can use. RStudio is operating in a separate environment to our main project DNANexus folders, so it cannot see anything you have not added to your virtual environment.
 3. Once you've done this, go back to 'Console' and use the usual method of opening your dataset e.g. fread from data.table
 
 ## Saving files when you are done
