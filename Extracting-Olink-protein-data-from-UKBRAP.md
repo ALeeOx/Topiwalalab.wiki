@@ -10,5 +10,5 @@ The field names are currently extracted on the main page and called olink_fieldn
 Tools > JupyterLab > New JupyterLab > DNA Nexus > Python3 Kernel
 Follow [this resource](https://github.com/ALeeOx/Topiwalalab/blob/main/Extract%20O-link%20field%20names.ipynb) for the code if you need to extract O-link field names again.
 
-##Step 2: Table export the O-link data
+## Step 2: Table export the O-link data
 Tools > Tool library > Table exporter > Run > Rename job name > Select output location > Next > Select appropriate dataset/cohort > Use 'olink_fieldnames.txt' as the 'File containing Field Names' > Options > Rename Output Prefix to your new data.csv file > Start Analysis
