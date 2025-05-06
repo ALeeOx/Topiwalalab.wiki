@@ -4,7 +4,7 @@
 This is an abbreviated version.
 
 ## Starting a session:
-1. Tools > RStudio > NewRStudio (upper right) Note: use 'High' priority to avoid losing your interactive work! > Start Environment
+1. Tools > RStudio > NewRStudio (upper right) Note: use 'High' priority to avoid losing your interactive work, and consider changing 'Instance' to a higher memory one if you are working with a large dataset. More information about instance types [here](https://documentation.dnanexus.com/developer/api/running-analyses/instance-types) > Start Environment
 2. Once the RStudio session status changes to Ready, click on the session name or 'Open' next to status to open the RStudio environment.
 
 ## Getting files into your workspace
