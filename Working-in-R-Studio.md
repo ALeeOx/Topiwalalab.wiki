@@ -1,7 +1,7 @@
 # **Working in R Studio**
 [This](https://dnanexus.gitbook.io/uk-biobank-rap/working-on-the-research-analysis-platform/running-analysis-jobs/rstudio) is the UKBRAP guide to using RStudio on the RAP. It is very comprehensive!
 
-This is an abbreviated version.
+This page is an abbreviated version.
 
 ## Starting a session:
 1. Tools > RStudio > NewRStudio (upper right) Note: use 'High' priority to avoid losing your interactive work, and consider changing 'Instance' to a higher memory one if you are working with a large dataset. More information about instance types [here](https://documentation.dnanexus.com/developer/api/running-analyses/instance-types) > Start Environment
