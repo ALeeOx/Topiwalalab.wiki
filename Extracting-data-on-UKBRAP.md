@@ -24,7 +24,7 @@ If you are looking to get everyone's data without filtering, then go straight to
 
 <img width="1033" alt="Screenshot 2025-05-02 at 12 30 39" src="https://github.com/user-attachments/assets/57b783ad-2fbf-4552-bcfb-f02824f90a41" />
 
-The value of 'Link' is how the data is coded on the RAP. In this case p670_i0 means it is from the participant cohort (p) for data field 670, at baseline (instance 0, i0). You will need to generate a .txt file of a list of these codes formatted like this (you can just enter p670 if you want all the instances), separated by rows, as below.
+The value of 'Link' is how the data is coded on the RAP. In this case p670_i0 means it is from the participant cohort (p) for data field 670, at baseline (instance 0, i0). You will need to generate a .txt file of a list of these codes formatted like this (you must enter all the instances separately, e.g. p670_i0 and p670_i2. Leaving it blank e.g. p670 results in an error), separated by rows, as below.
 
 
 <img width="140" alt="Screenshot 2025-05-02 at 12 36 25" src="https://github.com/user-attachments/assets/bedc2168-3d16-430d-b5da-2f0570c17ed8" />
