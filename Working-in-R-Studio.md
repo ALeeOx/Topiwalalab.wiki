@@ -19,7 +19,7 @@ This page is an abbreviated version.
 
 If 'some_folder' does not exist it renames the file to 'some_folder.txt', so remember to check this.
 **IMPORTANT:**
-1. Please check file names because it can overwrite files with the same names!
+1. Please check file names because it can overwrite files with the same names or cause confusion because it doesn't prompt you to say there are 5 files with the same name in the same folder and you'll have to guess or go by timestamps to know what to delete. Easier to rename your files before saving to avoid the whole hassle.
 2. Remember to check your files have saved by navigating into the folders you would expect them to be in before terminating your R Studio session!! Files you work on in RStudio are saved on a temporary drive that gets erased the moment the session is terminated so you will lose it unless you save. You can also save your .Rmd file directly into the project.
 
 ## Terminating a session
