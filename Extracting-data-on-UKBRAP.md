@@ -29,7 +29,7 @@ The value of 'Link' is how the data is coded on the RAP. In this case p670_i0 me
 
 <img width="140" alt="Screenshot 2025-05-02 at 12 36 25" src="https://github.com/user-attachments/assets/bedc2168-3d16-430d-b5da-2f0570c17ed8" />
 
-
+**Important:** Always add 'eid' to the top of your text file otherwise you won't have the EIDs to work from!
 Next, you upload your .txt file into the UKBRAP by navigating to your folder, clicking 'Add' on the top right, and select 'Upload data'.
 
 ### **Method 2: Using the main data dictionary**
@@ -44,6 +44,8 @@ If you want to do this on RStudio on UKBRAP, [start a session](https://dnanexus.
 `dx download data_dictionary_2025feb.csv`
 
 Change the file name if you have a new data dictionary. Once you have the dictionary on R, you can extract the field IDs of interest to save into a .txt file.
+
+**Important:** Always add 'eid' to the top of your text file otherwise you won't have the EIDs to work from!
 
 ***
 
