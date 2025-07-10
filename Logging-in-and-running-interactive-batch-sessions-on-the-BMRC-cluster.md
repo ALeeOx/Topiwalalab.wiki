@@ -65,13 +65,13 @@ The BMRC link above gives you a worked example, but it's not R specific, so here
 
 `echo "Slurm Job ID: $SLURM_JOB_ID" `
 
-`echo "Run on host: "`hostname` 
+`echo "Run on host: "`hostname`` 
 
-`echo "Operating system: "`uname -s`
+`echo "Operating system: "`uname -s``
 
-`echo "Username: "`whoami` 
+`echo "Username: "`whoami`` 
 
-`echo "Started at: "`date` 
+`echo "Started at: "`date`` 
 
 `echo "------------------------------------------------" `
 
