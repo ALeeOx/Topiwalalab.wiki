@@ -31,8 +31,11 @@ Login to the cluster as usual, navigate to your /well/topiwala/users/[username] 
 The output you see on screen will look as follows: 
 
 [username@rescomp1]  srun -p short --pty bash 
+
 srun: job 84496 queued and waiting for resources 
+
 srun: job 84496 has been allocated resources 
+
 [username@compe028 ~]$
 
 When you have finished with the session, logout as normal by typing `exit` and you will return to the home directory. 
@@ -82,6 +85,7 @@ The BMRC link above gives you a worked example, but it's not R specific, so here
 `# End of job script`
 
 And the test.R file should look something like this:
+
 `library(data.table)`
 
 `library (ggplot2)`
