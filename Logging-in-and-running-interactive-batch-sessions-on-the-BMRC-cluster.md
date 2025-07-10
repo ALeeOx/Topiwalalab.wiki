@@ -30,10 +30,10 @@ Login to the cluster as usual, navigate to your /well/topiwala/users/[username] 
 
 The output you see on screen will look as follows: 
 
-`[username@rescomp1]  srun -p short --pty bash 
+[username@rescomp1]  srun -p short --pty bash 
 srun: job 84496 queued and waiting for resources 
 srun: job 84496 has been allocated resources 
-[username@compe028 ~]$ ` 
+[username@compe028 ~]$
 
 When you have finished with the session, logout as normal by typing `exit` and you will return to the home directory. 
 
@@ -72,8 +72,8 @@ echo "------------------------------------------------"
 module load R/4.3.2-gfbf-2023a
 Rscript test.R
 
-# End of job script`
-
+# End of job script
+`
 And the test.R file should look something like this:
 `library(data.table)
 library (ggplot2)
