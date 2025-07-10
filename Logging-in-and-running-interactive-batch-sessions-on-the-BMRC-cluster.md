@@ -44,43 +44,43 @@ The easiest way of running a long job is by submitting a bash script file to the
 
 The BMRC link above gives you a worked example, but it's not R specific, so here's an example of a .sh script that works. Change job name, output and error path usernames (the abc123) and the output/error file name if you like (output.out), and change the module if you're loading a different R module, and your Rscript name (test.R).
 
-`#This is now the bash script to pair with the R script
-#!/bin/bash 
-#SBATCH -J jobname
-#SBATCH -A Topiwala.prj 
-#SBATCH -p long
-#SBATCH -o /well/topiwala/users/abc123/output.out 
-#SBATCH -e /well/topiwala/users/abc123/error.err 
+`#This is now the bash script to pair with the R script`
+`#!/bin/bash `
+`#SBATCH -J jobname`
+`#SBATCH -A Topiwala.prj `
+`#SBATCH -p long`
+`#SBATCH -o /well/topiwala/users/abc123/output.out `
+`#SBATCH -e /well/topiwala/users/abc123/error.err `
 
-#SBATCH -c 3
-# Some useful data about the job to help with debugging 
+`#SBATCH -c 3`
+`# Some useful data about the job to help with debugging` 
 
-echo "------------------------------------------------" 
+`echo "------------------------------------------------" `
 
-echo "Slurm Job ID: $SLURM_JOB_ID" 
+`echo "Slurm Job ID: $SLURM_JOB_ID" `
 
-echo "Run on host: "`hostname` 
+`echo "Run on host: "`hostname`` 
 
-echo "Operating system: "`uname -s` 
+`echo "Operating system: "`uname -s` `
 
-echo "Username: "`whoami` 
+`echo "Username: "`whoami`` 
 
-echo "Started at: "`date` 
+`echo "Started at: "`date`` 
 
-echo "------------------------------------------------" 
+`echo "------------------------------------------------" `
 
-module load R/4.3.2-gfbf-2023a
-Rscript test.R
+`module load R/4.3.2-gfbf-2023a`
+`Rscript test.R`
 
-# End of job script
-`
+`# End of job script`
+
 And the test.R file should look something like this:
-`library(data.table)
-library (ggplot2)
+`library(data.table)`
+`library (ggplot2)`
 
-test<-as.data.frame(fread("/well/topiwala/users/abc123/cohortfile.csv"))
-#R code here
-write.csv(final result,"/well/topiwala/users/abc123/testresults.csv",row.names=F)`
+`test<-as.data.frame(fread("/well/topiwala/users/abc123/cohortfile.csv"))`
+`#R code here`
+`write.csv(final result,"/well/topiwala/users/abc123/testresults.csv",row.names=F)`
 
 Then you put the sbatch into the command line:
 
